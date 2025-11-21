@@ -157,20 +157,20 @@ Word lists are automatically downloaded on first run to the `wordlists/` directo
 
 ```text
 spell-bee-solver/
- main.py # Entry point
- src/
-    spell_bee_solver/
-        config_loader.py # Configuration handling
-        word_list_manager.py # Word list management
-        browser_controller.py # Browser automation
-        notification_detector.py # Game response detection
-        typing_simulator.py # Human-like typing
- wordlists/ # Auto-downloaded dictionaries
- screenshots/ # Generated screenshots
- config.json # Configuration file
- requirements.txt # Python dependencies
- Makefile # Build automation
- README.md
+├── main.py # Entry point
+├── src/
+│ └── spell_bee_solver/
+│ ├── config_loader.py # Configuration handling
+│ ├── word_list_manager.py # Word list management
+│ ├── browser_controller.py # Browser automation
+│ ├── notification_detector.py # Game response detection
+│ └── typing_simulator.py # Human-like typing
+├── wordlists/ # Auto-downloaded dictionaries
+├── screenshots/ # Generated screenshots
+├── config.json # Configuration file
+├── requirements.txt # Python dependencies
+├── Makefile # Build automation
+└── README.md
 ```
 
 ## How It Works
