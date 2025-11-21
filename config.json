@@ -1,0 +1,34 @@
+{
+  "server": {
+    "url": "https://spellbee.org",
+    "load_timeout": 15000
+  },
+  "selectors": {
+    "hive": "#hexGrid",
+    "center_letter": "#center-letter p",
+    "all_cells": ".hexLink p",
+    "input_field": "#testword",
+    "message": "#too-short, #good, #great, #amazing, #pangram, #already-found, #invalid-word, #miss-center",
+    "submit_button": "#submit_button"
+  },
+  "timing": {
+    "pause_between_attempts": 0.4,
+    "message_timeout": 300,
+    "typing_speed": {
+      "min_delay": 0.05,
+      "max_delay": 0.15
+    }
+  },
+  "output": {
+    "show_browser": true,
+    "print_progress_every": 100,
+    "print_rejected": false
+  },
+  "word_list": {
+    "sources": ["community", "twl06", "sowpods", "words_alpha", "enable1"],
+    "min_length": 4,
+    "max_length": 11,
+    "exclude_proper_nouns": true
+  }
+}
+
